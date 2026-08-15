@@ -1,0 +1,14 @@
+dataset: datasets/qa-debugging.yaml
+model: mock
+judge_model: mock
+models:
+  mock: {kind: mock}
+  openai: {kind: openai_compatible, base_url: "https://api.openai.com/v1", model: "gpt-4.1-mini", api_key_env: OPENAI_API_KEY, input_price_per_million: 0.40, output_price_per_million: 1.60}
+  local-openai: {kind: openai_compatible, base_url: "http://127.0.0.1:8000/v1", model: "local-model"}
+  ollama: {kind: ollama, base_url: "http://127.0.0.1:11434", model: "qwen2.5:0.5b"}
+workers: 8
+temperature: 0.0
+timeout_seconds: 10.0
+retries: 2
+cache_directory: .cache/responses
+regression_threshold: 0.01

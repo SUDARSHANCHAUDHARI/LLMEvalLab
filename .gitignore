@@ -1,0 +1,16 @@
+.venv/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+results/tables/*
+results/figures/*
+!results/tables/mock/
+!results/tables/mock/report.json
+!results/tables/mock/report.csv
+!results/tables/mock/report.md
+!results/tables/mock/report.html
+!results/tables/mock/comparison.json
+!results/tables/mock/comparison.md
+!results/tables/mock/comparison.html

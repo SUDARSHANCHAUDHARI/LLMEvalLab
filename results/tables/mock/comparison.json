@@ -1,0 +1,17 @@
+{
+  "overall_change": 0.0,
+  "regression": false,
+  "category_changes": {
+    "api_testing": 0.0,
+    "bug_analysis": 0.0,
+    "edge_cases": 0.0,
+    "log_interpretation": 0.0,
+    "requirements": 0.0,
+    "support_reasoning": 0.0,
+    "test_generation": 0.0
+  },
+  "category_regressions": [],
+  "latency_change": 0.0,
+  "token_change": 0,
+  "cost_change": 0.0
+}

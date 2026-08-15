@@ -1,0 +1,700 @@
+- id: qa-001
+  category: bug_analysis
+  prompt: "Analyze software QA case 001. EXPECTED: action-001"
+  expected: action-001
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-002
+  category: log_interpretation
+  prompt: "Analyze software QA case 002. EXPECTED: action-002"
+  expected: action-002
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-003
+  category: test_generation
+  prompt: "Analyze software QA case 003. EXPECTED: action-003"
+  expected: action-003
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-004
+  category: api_testing
+  prompt: "Analyze software QA case 004. EXPECTED: action-004"
+  expected: action-004
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-005
+  category: edge_cases
+  prompt: "Analyze software QA case 005. EXPECTED: action-005"
+  expected: action-005
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-006
+  category: requirements
+  prompt: "Analyze software QA case 006. EXPECTED: action-006"
+  expected: action-006
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-007
+  category: support_reasoning
+  prompt: "Analyze software QA case 007. EXPECTED: action-007"
+  expected: action-007
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-008
+  category: bug_analysis
+  prompt: "Analyze software QA case 008. EXPECTED: action-008"
+  expected: action-008
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-009
+  category: log_interpretation
+  prompt: "Analyze software QA case 009. EXPECTED: action-009"
+  expected: action-009
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-010
+  category: test_generation
+  prompt: "Analyze software QA case 010. EXPECTED: action-010"
+  expected: action-010
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-011
+  category: api_testing
+  prompt: "Analyze software QA case 011. EXPECTED: action-011"
+  expected: action-011
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-012
+  category: edge_cases
+  prompt: "Analyze software QA case 012. EXPECTED: action-012"
+  expected: action-012
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-013
+  category: requirements
+  prompt: "Analyze software QA case 013. EXPECTED: action-013"
+  expected: action-013
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-014
+  category: support_reasoning
+  prompt: "Analyze software QA case 014. EXPECTED: action-014"
+  expected: action-014
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-015
+  category: bug_analysis
+  prompt: "Analyze software QA case 015. EXPECTED: action-015"
+  expected: action-015
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-016
+  category: log_interpretation
+  prompt: "Analyze software QA case 016. EXPECTED: action-016"
+  expected: action-016
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-017
+  category: test_generation
+  prompt: "Analyze software QA case 017. EXPECTED: action-017"
+  expected: action-017
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-018
+  category: api_testing
+  prompt: "Analyze software QA case 018. EXPECTED: action-018"
+  expected: action-018
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-019
+  category: edge_cases
+  prompt: "Analyze software QA case 019. EXPECTED: action-019"
+  expected: action-019
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-020
+  category: requirements
+  prompt: "Analyze software QA case 020. EXPECTED: action-020"
+  expected: action-020
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-021
+  category: support_reasoning
+  prompt: "Analyze software QA case 021. EXPECTED: action-021"
+  expected: action-021
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-022
+  category: bug_analysis
+  prompt: "Analyze software QA case 022. EXPECTED: action-022"
+  expected: action-022
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-023
+  category: log_interpretation
+  prompt: "Analyze software QA case 023. EXPECTED: action-023"
+  expected: action-023
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-024
+  category: test_generation
+  prompt: "Analyze software QA case 024. EXPECTED: action-024"
+  expected: action-024
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-025
+  category: api_testing
+  prompt: "Analyze software QA case 025. EXPECTED: action-025"
+  expected: action-025
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-026
+  category: edge_cases
+  prompt: "Analyze software QA case 026. EXPECTED: action-026"
+  expected: action-026
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-027
+  category: requirements
+  prompt: "Analyze software QA case 027. EXPECTED: action-027"
+  expected: action-027
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-028
+  category: support_reasoning
+  prompt: "Analyze software QA case 028. EXPECTED: action-028"
+  expected: action-028
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-029
+  category: bug_analysis
+  prompt: "Analyze software QA case 029. EXPECTED: action-029"
+  expected: action-029
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-030
+  category: log_interpretation
+  prompt: "Analyze software QA case 030. EXPECTED: action-030"
+  expected: action-030
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-031
+  category: test_generation
+  prompt: "Analyze software QA case 031. EXPECTED: action-031"
+  expected: action-031
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-032
+  category: api_testing
+  prompt: "Analyze software QA case 032. EXPECTED: action-032"
+  expected: action-032
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-033
+  category: edge_cases
+  prompt: "Analyze software QA case 033. EXPECTED: action-033"
+  expected: action-033
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-034
+  category: requirements
+  prompt: "Analyze software QA case 034. EXPECTED: action-034"
+  expected: action-034
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-035
+  category: support_reasoning
+  prompt: "Analyze software QA case 035. EXPECTED: action-035"
+  expected: action-035
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-036
+  category: bug_analysis
+  prompt: "Analyze software QA case 036. EXPECTED: action-036"
+  expected: action-036
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-037
+  category: log_interpretation
+  prompt: "Analyze software QA case 037. EXPECTED: action-037"
+  expected: action-037
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-038
+  category: test_generation
+  prompt: "Analyze software QA case 038. EXPECTED: action-038"
+  expected: action-038
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-039
+  category: api_testing
+  prompt: "Analyze software QA case 039. EXPECTED: action-039"
+  expected: action-039
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-040
+  category: edge_cases
+  prompt: "Analyze software QA case 040. EXPECTED: action-040"
+  expected: action-040
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-041
+  category: requirements
+  prompt: "Analyze software QA case 041. EXPECTED: action-041"
+  expected: action-041
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-042
+  category: support_reasoning
+  prompt: "Analyze software QA case 042. EXPECTED: action-042"
+  expected: action-042
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-043
+  category: bug_analysis
+  prompt: "Analyze software QA case 043. EXPECTED: action-043"
+  expected: action-043
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-044
+  category: log_interpretation
+  prompt: "Analyze software QA case 044. EXPECTED: action-044"
+  expected: action-044
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-045
+  category: test_generation
+  prompt: "Analyze software QA case 045. EXPECTED: action-045"
+  expected: action-045
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-046
+  category: api_testing
+  prompt: "Analyze software QA case 046. EXPECTED: action-046"
+  expected: action-046
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-047
+  category: edge_cases
+  prompt: "Analyze software QA case 047. EXPECTED: action-047"
+  expected: action-047
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-048
+  category: requirements
+  prompt: "Analyze software QA case 048. EXPECTED: action-048"
+  expected: action-048
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-049
+  category: support_reasoning
+  prompt: "Analyze software QA case 049. EXPECTED: action-049"
+  expected: action-049
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-050
+  category: bug_analysis
+  prompt: "Analyze software QA case 050. EXPECTED: action-050"
+  expected: action-050
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-051
+  category: log_interpretation
+  prompt: "Analyze software QA case 051. EXPECTED: action-051"
+  expected: action-051
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-052
+  category: test_generation
+  prompt: "Analyze software QA case 052. EXPECTED: action-052"
+  expected: action-052
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-053
+  category: api_testing
+  prompt: "Analyze software QA case 053. EXPECTED: action-053"
+  expected: action-053
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-054
+  category: edge_cases
+  prompt: "Analyze software QA case 054. EXPECTED: action-054"
+  expected: action-054
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-055
+  category: requirements
+  prompt: "Analyze software QA case 055. EXPECTED: action-055"
+  expected: action-055
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-056
+  category: support_reasoning
+  prompt: "Analyze software QA case 056. EXPECTED: action-056"
+  expected: action-056
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-057
+  category: bug_analysis
+  prompt: "Analyze software QA case 057. EXPECTED: action-057"
+  expected: action-057
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-058
+  category: log_interpretation
+  prompt: "Analyze software QA case 058. EXPECTED: action-058"
+  expected: action-058
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-059
+  category: test_generation
+  prompt: "Analyze software QA case 059. EXPECTED: action-059"
+  expected: action-059
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-060
+  category: api_testing
+  prompt: "Analyze software QA case 060. EXPECTED: action-060"
+  expected: action-060
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-061
+  category: edge_cases
+  prompt: "Analyze software QA case 061. EXPECTED: action-061"
+  expected: action-061
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-062
+  category: requirements
+  prompt: "Analyze software QA case 062. EXPECTED: action-062"
+  expected: action-062
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-063
+  category: support_reasoning
+  prompt: "Analyze software QA case 063. EXPECTED: action-063"
+  expected: action-063
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-064
+  category: bug_analysis
+  prompt: "Analyze software QA case 064. EXPECTED: action-064"
+  expected: action-064
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-065
+  category: log_interpretation
+  prompt: "Analyze software QA case 065. EXPECTED: action-065"
+  expected: action-065
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-066
+  category: test_generation
+  prompt: "Analyze software QA case 066. EXPECTED: action-066"
+  expected: action-066
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-067
+  category: api_testing
+  prompt: "Analyze software QA case 067. EXPECTED: action-067"
+  expected: action-067
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-068
+  category: edge_cases
+  prompt: "Analyze software QA case 068. EXPECTED: action-068"
+  expected: action-068
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-069
+  category: requirements
+  prompt: "Analyze software QA case 069. EXPECTED: action-069"
+  expected: action-069
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-070
+  category: support_reasoning
+  prompt: "Analyze software QA case 070. EXPECTED: action-070"
+  expected: action-070
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-071
+  category: bug_analysis
+  prompt: "Analyze software QA case 071. EXPECTED: action-071"
+  expected: action-071
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-072
+  category: log_interpretation
+  prompt: "Analyze software QA case 072. EXPECTED: action-072"
+  expected: action-072
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-073
+  category: test_generation
+  prompt: "Analyze software QA case 073. EXPECTED: action-073"
+  expected: action-073
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-074
+  category: api_testing
+  prompt: "Analyze software QA case 074. EXPECTED: action-074"
+  expected: action-074
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-075
+  category: edge_cases
+  prompt: "Analyze software QA case 075. EXPECTED: action-075"
+  expected: action-075
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-076
+  category: requirements
+  prompt: "Analyze software QA case 076. EXPECTED: action-076"
+  expected: action-076
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-077
+  category: support_reasoning
+  prompt: "Analyze software QA case 077. EXPECTED: action-077"
+  expected: action-077
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-078
+  category: bug_analysis
+  prompt: "Analyze software QA case 078. EXPECTED: action-078"
+  expected: action-078
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-079
+  category: log_interpretation
+  prompt: "Analyze software QA case 079. EXPECTED: action-079"
+  expected: action-079
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-080
+  category: test_generation
+  prompt: "Analyze software QA case 080. EXPECTED: action-080"
+  expected: action-080
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-081
+  category: api_testing
+  prompt: "Analyze software QA case 081. EXPECTED: action-081"
+  expected: action-081
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-082
+  category: edge_cases
+  prompt: "Analyze software QA case 082. EXPECTED: action-082"
+  expected: action-082
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-083
+  category: requirements
+  prompt: "Analyze software QA case 083. EXPECTED: action-083"
+  expected: action-083
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-084
+  category: support_reasoning
+  prompt: "Analyze software QA case 084. EXPECTED: action-084"
+  expected: action-084
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-085
+  category: bug_analysis
+  prompt: "Analyze software QA case 085. EXPECTED: action-085"
+  expected: action-085
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-086
+  category: log_interpretation
+  prompt: "Analyze software QA case 086. EXPECTED: action-086"
+  expected: action-086
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-087
+  category: test_generation
+  prompt: "Analyze software QA case 087. EXPECTED: action-087"
+  expected: action-087
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-088
+  category: api_testing
+  prompt: "Analyze software QA case 088. EXPECTED: action-088"
+  expected: action-088
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-089
+  category: edge_cases
+  prompt: "Analyze software QA case 089. EXPECTED: action-089"
+  expected: action-089
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-090
+  category: requirements
+  prompt: "Analyze software QA case 090. EXPECTED: action-090"
+  expected: action-090
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-091
+  category: support_reasoning
+  prompt: "Analyze software QA case 091. EXPECTED: action-091"
+  expected: action-091
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-092
+  category: bug_analysis
+  prompt: "Analyze software QA case 092. EXPECTED: action-092"
+  expected: action-092
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-093
+  category: log_interpretation
+  prompt: "Analyze software QA case 093. EXPECTED: action-093"
+  expected: action-093
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-094
+  category: test_generation
+  prompt: "Analyze software QA case 094. EXPECTED: action-094"
+  expected: action-094
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-095
+  category: api_testing
+  prompt: "Analyze software QA case 095. EXPECTED: action-095"
+  expected: action-095
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-096
+  category: edge_cases
+  prompt: "Analyze software QA case 096. EXPECTED: action-096"
+  expected: action-096
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-097
+  category: requirements
+  prompt: "Analyze software QA case 097. EXPECTED: action-097"
+  expected: action-097
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-098
+  category: support_reasoning
+  prompt: "Analyze software QA case 098. EXPECTED: action-098"
+  expected: action-098
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-099
+  category: bug_analysis
+  prompt: "Analyze software QA case 099. EXPECTED: action-099"
+  expected: action-099
+  grader: exact
+  metadata: {difficulty: smoke}
+
+- id: qa-100
+  category: log_interpretation
+  prompt: "Analyze software QA case 100. EXPECTED: action-100"
+  expected: action-100
+  grader: exact
+  metadata: {difficulty: smoke}
+
