@@ -13,13 +13,16 @@ from .graders import grade
 from .schema import EvalCase
 
 LOGGER = logging.getLogger(__name__)
+# Bump to invalidate cached responses when the cached format or grading inputs change.
+GRADER_VERSION = "1"
 
 
 def run_case(case: EvalCase, adapter: ModelAdapter, temperature: float, timeout: float,
              retries: int, cache_directory: str | Path,
              judge_adapter: ModelAdapter | None = None) -> dict[str, Any]:
     cache = Path(cache_directory); cache.mkdir(parents=True, exist_ok=True)
-    key = sha256(f"{adapter.name}:{temperature}:{case.prompt}".encode()).hexdigest()
+    identity = ":".join(str(getattr(adapter, field, "")) for field in ("name", "model", "base_url"))
+    key = sha256(f"{GRADER_VERSION}:{identity}:{temperature}:{case.prompt}".encode()).hexdigest()
     path = cache / f"{key}.json"
     if path.exists():
         LOGGER.debug("Cache hit case=%s adapter=%s", case.id, adapter.name)

@@ -33,8 +33,9 @@ comparisons retain category, latency, token, and cost changes.
   clients with usage/cost extraction and environment-only credentials.
 - `graders.py` supports exact, regex, JSON Schema, semantic overlap, rubric, custom callable, and
   explicitly configured LLM-as-judge evaluation.
-- `runner.py` hashes model/temperature/prompt cache keys, retries transient failures, dispatches a
-  thread pool, grades cases, and aggregates category and resource metrics.
+- `runner.py` hashes adapter name, model id, base URL, grader version, temperature and prompt into
+  cache keys, retries transient failures, dispatches a thread pool, grades cases, and aggregates
+  category and resource metrics.
 - `reporting.py` writes per-model reports and regression comparisons including category, latency,
   token, and cost deltas.
 - `cli.py` provides structured progress logging and the main validation/run/report/compare workflow.
