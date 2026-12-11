@@ -52,3 +52,18 @@ def test_adapter_factory_and_llm_judge(tmp_path) -> None:
     records = run_suite([case], MockAdapter(), 1, temperature=0, timeout=1, retries=0,
                         cache_directory=tmp_path, judge_adapter=Judge())
     assert records[0]["passed"] and records[0]["score"] == 0.8
+
+
+def test_cache_key_separates_models_behind_the_same_config_name(tmp_path) -> None:
+    class Fixed:
+        def __init__(self, model: str) -> None:
+            self.name, self.model, self.base_url = "openai", model, "https://example.test/v1"
+
+        def generate(self, prompt: str, temperature: float, timeout: float) -> ModelResponse:
+            del prompt, temperature, timeout
+            return ModelResponse(self.model, 1, 1, 0.0)
+
+    case = EvalCase("c", "debug", "same prompt", "model-b", "exact")
+    options = {"temperature": 0, "timeout": 1, "retries": 0, "cache_directory": tmp_path}
+    assert run_suite([case], Fixed("model-a"), 1, **options)[0]["response"] == "model-a"
+    assert run_suite([case], Fixed("model-b"), 1, **options)[0]["response"] == "model-b"
