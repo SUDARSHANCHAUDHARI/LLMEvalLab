@@ -5,14 +5,25 @@ from pathlib import Path
 from typing import Any
 
 
+def markdown_cell(value: Any) -> str:
+    """Escape dataset-controlled text so it stays inside one Markdown table cell."""
+    text = html.escape(str(value), quote=False).replace("\\", "\\\\")
+    for character in "|[]`":
+        text = text.replace(character, f"\\{character}")
+    return " ".join(text.splitlines())
+
+
 def write_reports(records: list[dict[str, Any]], summary: dict[str, Any], directory: str | Path) -> None:
     output = Path(directory); output.mkdir(parents=True, exist_ok=True)
     (output / "report.json").write_text(json.dumps({"summary": summary, "records": records}, indent=2))
     with (output / "report.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=records[0].keys()); writer.writeheader(); writer.writerows(records)
-    rows = "\n".join(f"| {r['id']} | {r['category']} | {r['score']:.3f} | {r['passed']} |" for r in records)
+    rows = "\n".join(
+        f"| {markdown_cell(r['id'])} | {markdown_cell(r['category'])} | {r['score']:.3f} | {r['passed']} |"
+        for r in records
+    )
     categories = "\n".join(
-        f"| {name} | {score:.3f} |" for name, score in summary["category_scores"].items()
+        f"| {markdown_cell(name)} | {score:.3f} |" for name, score in summary["category_scores"].items()
     )
     markdown = (
         f"# Evaluation Report\n\nOverall: {summary['overall_score']:.3f}\n\n"
@@ -61,7 +72,7 @@ def write_comparison(result: dict[str, Any], output: str | Path) -> None:
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "comparison.json").write_text(json.dumps(result, indent=2))
     rows = "\n".join(
-        f"| {name} | {change:+.3f} |" for name, change in result["category_changes"].items()
+        f"| {markdown_cell(name)} | {change:+.3f} |" for name, change in result["category_changes"].items()
     )
     markdown = (
         f"# Regression Comparison\n\nOverall change: {result['overall_change']:+.3f}\n\n"
